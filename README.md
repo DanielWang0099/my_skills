@@ -10,7 +10,7 @@ A small collection of custom agent skills.
 | Ready to use | `c-academic-research-suite` |
 | Ready to use | `c-schedule-assistant` |
 | Ready to use | `c-self-restart` |
-| Ready to use | `c-ui-fundamentals` |
+| Ready to use | `frontend-design` |
 
 ## Table of contents
 
@@ -20,7 +20,7 @@ A small collection of custom agent skills.
 - [c-academic-research-suite — Ready to use](#c-academic-research-suite)
 - [c-schedule-assistant — Ready to use](#c-schedule-assistant)
 - [c-self-restart — Ready to use](#c-self-restart)
-- [c-ui-fundamentals — Ready to use](#c-ui-fundamentals)
+- [frontend-design — Ready to use](#frontend-design)
 
 ## Install all available skills
 
@@ -33,7 +33,7 @@ https://github.com/DanielWang0099/my_skills into the agent's supported skills
 directory. Clone that repository and discover each of these skill directories:
 c-academic-research-suite, c-misunderstandings-correction, c-explain-diff-html,
 c-long-horizon-start-to-end-setup, c-schedule-assistant, c-self-restart,
-and c-ui-fundamentals.
+and frontend-design.
 Preserve each directory's complete folder structure and supporting files.
 
 Make all seven currently available skills discoverable. Do not copy OAuth files,
@@ -164,23 +164,9 @@ continuation. Apply the auto-restart gate and one-restart guard, verify the
 current host's agent-list and resume commands, and never guess changed CLI flags.
 ```
 
-## c-ui-fundamentals
+## frontend-design
 
-<p><img src="https://img.shields.io/badge/Ready%20to%20use-2ea44f?style=for-the-badge" alt="Ready to use"></p>
-
-A style-neutral quality baseline for Codex UI work. It covers consistency,
-responsive layouts, interaction states, accessibility, forms, and data displays,
-with an optional layout audit script. No additional configuration is required.
-
-**LLM installation prompt**
-
-```text
-Install the c-ui-fundamentals skill from
-https://github.com/DanielWang0099/my_skills/tree/main/c-ui-fundamentals.
-Preserve the complete skill directory, including its references, assets, and
-layout audit script. Use it as a style-neutral quality baseline whenever
-building or editing a user interface. No additional configuration is required.
-```
+This skill comes from [Anthropic's official Claude Code plugin](https://github.com/anthropics/claude-plugins-official/tree/44490cccaf6d9f82fdeec9416fbf7c9bd72575dc/plugins/frontend-design/skills/frontend-design).
 
 ## Credits and licenses
 
