@@ -166,7 +166,20 @@ current host's agent-list and resume commands, and never guess changed CLI flags
 
 ## frontend-design
 
-This skill comes from [Anthropic's official Claude Code plugin](https://github.com/anthropics/claude-plugins-official/tree/44490cccaf6d9f82fdeec9416fbf7c9bd72575dc/plugins/frontend-design/skills/frontend-design).
+<p><img src="https://img.shields.io/badge/Ready%20to%20use-2ea44f?style=for-the-badge" alt="Ready to use"></p>
+
+Designs distinctive web interfaces with typography, layout, and motion tailored
+to the product and its audience.
+
+**LLM installation prompt**
+
+```text
+Install the frontend-design skill from
+https://github.com/DanielWang0099/my_skills/tree/main/frontend-design.
+Copy the complete skill directory, including SKILL.md and LICENSE.txt, into the
+agent's supported skills directory. Use it for new frontend designs or redesigns.
+No additional configuration is required.
+```
 
 ## Credits and licenses
 
@@ -178,3 +191,5 @@ This skill comes from [Anthropic's official Claude Code plugin](https://github.c
 - **Explain Diff HTML:** adapted from Geoffrey Litt's
   [original gist](https://gist.github.com/geoffreylitt/a29df1b5f9865506e8952488eac3d524).
   Thanks, Geoffrey.
+- **Frontend Design** comes from Anthropic's official Claude Code plugin and
+  is distributed under the Apache License 2.0. [Upstream skill](https://github.com/anthropics/claude-plugins-official/tree/44490cccaf6d9f82fdeec9416fbf7c9bd72575dc/plugins/frontend-design/skills/frontend-design) · [Bundled license](frontend-design/LICENSE.txt).
